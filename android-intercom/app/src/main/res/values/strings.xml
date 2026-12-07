@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Intercom Capacete</string>
+    <string name="notification_channel_name">Intercomunicador ativo</string>
+    <string name="notification_channel_desc">Mantém o link Bluetooth e o áudio do intercomunicador em execução.</string>
+    <string name="notification_action_talk">Falar / Mutar</string>
+    <string name="notification_action_stop">Encerrar</string>
+</resources>
